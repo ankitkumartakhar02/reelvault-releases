@@ -1,0 +1,51 @@
+name: Update ReelVault release notes to latest OTA
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/update-release-notes-v1410.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-notes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update v1.4.0 release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'EOF'
+          # ReelVault v1.4.0 — latest OTA v1.4.10
+
+          Save Instagram reels and YouTube videos, and find them again when you need them. ReelVault analyses every saved link automatically and organises it by category.
+
+          > Install the **v1.4.0 base APK** below once. After that, every update arrives inside the app by OTA — no new APK needed. Latest OTA: **v1.4.10**.
+
+          ## What's new (OTA up to v1.4.10)
+
+          - **Force OTA update popup:** the app checks automatically on open and when it returns to the foreground. If an update is available, an **“Update to latest — Update now”** popup shows on screen — no need to go to Settings.
+          - **Actual-video analysis:** subject, title, category and points come from the real reel video, audio and on-screen text — never from the caption or cover.
+          - **Audio-first song identification:** original-audio reels are identified by listening to the audio (example: **Bandook 2**), with the exact album cover and listen links. No guessed song names.
+          - **Multi-item reels, properly organised:** compact list with search and expandable rows; every song/movie/tool separate with its own image and exact links. Cap raised to **100 items**.
+          - **Honest counts:** if a “Top 20” reel actually contains 19 songs, the card shows the real 19 with artists, covers and links — nothing invented.
+          - **No duplicate links:** each platform appears once, inside its own item card.
+          - **Pending fixed:** large videos analyse through a smaller rendition; deleted reels show “Reel not found” instead of pending forever; no analysing loop.
+          - **Share to ReelVault** from Instagram and YouTube, with notification and automatic scanning.
+          - **YouTube support:** watch, Shorts, Live, Music and youtu.be links.
+          - **Exact links only:** IMDb + legal OTT for movies, exact listen links for music, exact official site/GitHub for tools, exact product buy links for shopping.
+          - Separate library for every user, cloud sync, Email/Google login. Facebook login and email reminders coming soon for public users.
+
+          ## Install
+
+          1. Download the APK from Assets below and install it (allow “Install unknown apps” if asked).
+          2. Log in with Email or Google.
+          3. Paste or share any Instagram reel / YouTube link — analysis starts automatically.
+          4. New updates will pop up inside the app automatically.
+
+          Official APK releases only — source code is in a private repository.
+          EOF
+          gh release edit v1.4.0 --repo "$GITHUB_REPOSITORY" --title "ReelVault v1.4.0 — latest OTA v1.4.10" --notes-file notes.md
+          gh release view v1.4.0 --repo "$GITHUB_REPOSITORY"
