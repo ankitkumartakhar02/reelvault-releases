@@ -1,77 +1,84 @@
 <div align="center">
 
-<img src="https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/logo.svg" alt="ReelVault logo" width="110" />
+<img src="https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/logo.svg" alt="ReelVault logo" width="100" />
 
 # ReelVault
 
-**Never lose a useful reel again.**
+### You save reels. Then you forget them. ReelVault fixes that.
 
-Save Instagram reels and get automatic analysis — what the video tells, what it is used for,
-all points, exact project links and screenshots, organised into library sections.
+Paste an Instagram reel link — ReelVault understands the reel for you and saves
+**what it tells, all its points, exact links and screenshots** in an organised library.
 
-[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ankitkumartakhar02/reelvault-releases/releases)
-[![APK](https://img.shields.io/badge/APK-v1.0.0-7B2D26?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)
-[![Size](https://img.shields.io/badge/Size-36%20MB-C47A1A?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)
-[![Orion Store](https://img.shields.io/badge/Orion%20Store-Submitted-blue?style=for-the-badge)](https://github.com/RookieEnough/Orion-Data/issues/5480)
-
-[**⬇️ Download ReelVault v1.0.0 APK**](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)
+[![Download APK](https://img.shields.io/badge/⬇️_Download_APK-v1.0.0_·_36_MB-7B2D26?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)
+[![Android](https://img.shields.io/badge/Android-7.0_to_latest-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ankitkumartakhar02/reelvault-releases/releases)
+[![Orion Store](https://img.shields.io/badge/Orion_Store-Submitted_·_Review_Pending-2563EB?style=for-the-badge)](https://github.com/RookieEnough/Orion-Data/issues/5480)
 
 </div>
 
 ---
 
-## 📸 Screenshots
+## The problem → the solution
+
+| 😖 Before ReelVault | ✅ With ReelVault |
+|---|---|
+| Useful reels buried in Instagram saves | Every reel analysed and filed in the right section |
+| You remember saving it, not what it said | Title, summary, use-case and **all points** written out |
+| The tool/website name is lost in the video | **Exact** project link + GitHub repository, ready to tap |
+| No screenshot when you need it later | Clear relevant screenshot saved with the item |
+
+## How it works
+
+| 1️⃣ Paste | 2️⃣ Analyse | 3️⃣ Use it later |
+|:---:|:---:|:---:|
+| Paste any Instagram reel link. No caption needed. | Gemini AI reads the reel and extracts title, category, all points, exact links, screenshot. | Search your library by need or name, open the exact link, revisit anytime. |
+
+## 📸 See it
 
 | Home | Library | Detail | Login |
 |:---:|:---:|:---:|:---:|
 | <img src="https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/screenshots/home.jpg?v=2" width="180" /> | <img src="https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/screenshots/library.jpg" width="180" /> | <img src="https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/screenshots/detail.jpg" width="180" /> | <img src="https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/screenshots/login.jpg?v=2" width="180" /> |
+| Save reels. Understand them. | Your library, organised. | All points, exact links. | Never lose a useful reel again. |
 
-## ✨ Features
+## ✨ What you get
 
-- 🔗 **Paste a reel link** — analysis starts automatically, no caption needed
-- 🧠 **Automatic AI analysis** — what the video tells, what it is used for, and **all points** from the reel
-- 🎯 **Exact links only** — the real app / tool / website / GitHub repository from the reel, never search or generic AI-platform links
-- 🖼️ **Relevant screenshots** — one clear screenshot by default, multiple when the reel needs it
-- 🗂️ **Organised library** — automatic sections: Movies, Websites, Apps & Tools, Study, Business, Fitness, Food, Travel and more
-- 👤 **Separate library for every user** — your saved reels are only yours
-- ☁️ **Cloud sync** — library restored on reinstall / new phone
-- 🔐 **Email & Google login** — Facebook login and email reminders are **coming soon** for public users
-- 📱 **Android 7 to latest** — optimized 36 MB APK
+| Feature | Why it matters |
+|---|---|
+| 🧠 **Automatic analysis** | What the video tells, what it is used for, every point — no manual notes |
+| 🎯 **Exact links only** | Real app/tool/website + exact GitHub repo. Never search pages or generic AI links |
+| 🖼️ **Relevant screenshots** | One clear screenshot by default, more only when the reel needs it |
+| 🗂️ **Auto sections** | Movies · Websites · Apps & Tools · Study · Business · Fitness · Food · Travel · News · Motivation · Shopping |
+| 👤 **Your library is yours** | Separate library for every user, based on the links you save |
+| ☁️ **Cloud sync** | Reinstall or change phone — your library comes back |
+| 🔐 **Email & Google login** | Facebook login and email reminders are **coming soon** for public users |
 
-## ⬇️ Installation
+## ⬇️ Install in 1 minute
 
-1. Download `reelvault-v1.0.0.apk` from the [Releases page](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0).
-2. Open the APK on your Android phone.
-3. If asked, allow **Install unknown apps** for your browser/file manager.
-4. Install, open ReelVault, and log in with **Email or Google**.
-5. Paste any Instagram reel link — analysis is automatic.
+1. Download the APK from the [**v1.0.0 release**](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0) (36 MB, Android 7 to latest).
+2. Open it and allow **Install unknown apps** if Android asks.
+3. Log in with **Email or Google**, paste a reel link — done.
 
-> ReelVault is also submitted to the **Orion Store** (review pending).
+> Also submitted to the **Orion Store** — review pending.
 
-## 🛠️ Tech Stack
+## 🛠️ Built with
 
 | Layer | Technology |
 |---|---|
 | App | React Native · Expo · TypeScript |
 | AI analysis | Google Gemini |
 | Auth | Clerk (Email, Google) |
-| Backend / Database | Appwrite (Functions + TablesDB) |
+| Backend | Appwrite Functions + TablesDB |
 | Email | Resend |
-| Website / Legal | Vercel |
+| Legal site | Vercel |
 
-## 📁 About this repository
+## 📁 This repository
 
-This repository contains **official ReelVault APK releases only**.
-The app source code is kept in a private repository.
+Official **APK releases only** — the app source code stays in a private repository.
 
-## 🔒 Privacy
+## 🔒 Privacy & legal
 
-- [Privacy Policy](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/privacy)
-- [Terms of Service](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/terms)
-- [Refund Policy](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/refund)
-- [Delete your data](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/delete-data)
+[Privacy](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/privacy) · [Terms](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/terms) · [Refund](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/refund) · [Delete your data](https://reelvault-legal-ankitkumartakhar02s-projects.vercel.app/delete-data)
 
-## 👨‍💻 Author
+---
 
-**Ankit Kumar** — B.Tech CSE, Government Engineering College Bharatpur
-[GitHub](https://github.com/ankitkumartakhar02) · [Portfolio](https://ankit-portfolio-brown.vercel.app)
+<div align="center"><b>Ankit Kumar</b> · B.Tech CSE, Government Engineering College Bharatpur<br/>
+<a href="https://github.com/ankitkumartakhar02">GitHub</a> · <a href="https://ankit-portfolio-brown.vercel.app">Portfolio</a></div>
