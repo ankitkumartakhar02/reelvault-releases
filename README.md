@@ -6,10 +6,12 @@
 
 ### You save reels. Then you forget them. ReelVault fixes that.
 
-Paste an Instagram reel link — ReelVault understands the reel for you and saves
-**what it tells, all its points, exact links and screenshots** in an organised library.
+Paste or share an Instagram reel or YouTube link — ReelVault understands the
+actual video for you and saves **what it tells, all its points, every item,
+exact links and the right image** in an organised library.
 
-[![Download APK](https://img.shields.io/badge/⬇️_Download_APK-v1.0.0_·_36_MB-7B2D26?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0)
+[![Download APK](https://img.shields.io/badge/⬇️_Download_APK-Latest_Release-7B2D26?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases)
+[![Current version](https://img.shields.io/badge/Current-v1.4.1_·_OTA_Update-C47A1A?style=for-the-badge)](https://github.com/ankitkumartakhar02/reelvault-releases/releases)
 [![Android](https://img.shields.io/badge/Android-7.0_to_latest-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ankitkumartakhar02/reelvault-releases/releases)
 [![Orion Store](https://img.shields.io/badge/Orion_Store-Submitted_·_Review_Pending-2563EB?style=for-the-badge)](https://github.com/RookieEnough/Orion-Data/issues/5480)
 
@@ -17,20 +19,40 @@ Paste an Instagram reel link — ReelVault understands the reel for you and save
 
 ---
 
+## Latest update — v1.4.1 (OTA)
+
+- **Over-the-air updates:** from v1.4.0 onwards, app fixes and improvements
+  arrive inside the app — no new APK download for small updates. Check anytime
+  in **Settings → About → Check for updates**.
+- **Actual-video analysis:** the subject comes from the real reel video and
+  audio — never from a misleading caption, hashtags or cover image.
+- **Pending fixed:** analysis completes, or honestly reports
+  **Reel not found** for deleted/private links. No endless analysing loop.
+- **Share to ReelVault:** share a reel from Instagram or a video from YouTube
+  straight into ReelVault; a notification confirms the link was saved.
+- **YouTube supported:** watch, Shorts, Live, Music and `youtu.be` links.
+- **Multi-item reels:** five songs, five movies or five tools in one reel —
+  every item gets its own detail, image and exact links, in reel order.
+
+> Note: the newest public APK on the Releases page may lag the OTA version.
+> Install the latest APK from Releases; once you are on v1.4.0 or newer,
+> further updates come over the air.
+
 ## The problem → the solution
 
 | 😖 Before ReelVault | ✅ With ReelVault |
 |---|---|
-| Useful reels buried in Instagram saves | Every reel analysed and filed in the right section |
+| Useful reels buried in Instagram saves | Every reel analysed and filed in the right category |
 | You remember saving it, not what it said | Title, summary, use-case and **all points** written out |
-| The tool/website name is lost in the video | **Exact** project link + GitHub repository, ready to tap |
-| No screenshot when you need it later | Clear relevant screenshot saved with the item |
+| The tool/website name is lost in the video | **Exact** official link + GitHub repository, ready to tap |
+| One reel, five songs — only one remembered | **Every item** listed separately with its own links |
+| No screenshot when you need it later | Official poster / album cover / relevant image saved |
 
 ## How it works
 
-| 1️⃣ Paste | 2️⃣ Analyse | 3️⃣ Use it later |
+| 1️⃣ Paste or share | 2️⃣ Analyse | 3️⃣ Use it later |
 |:---:|:---:|:---:|
-| Paste any Instagram reel link. No caption needed. | Gemini AI reads the reel and extracts title, category, all points, exact links, screenshot. | Search your library by need or name, open the exact link, revisit anytime. |
+| Copy a link and open the app, paste it, or Share → ReelVault. No caption needed. | AI reads the actual video and extracts title, category, all points, every item, exact links and image. | Search your library by need or name, open the exact link, revisit anytime. |
 
 ## 📸 See it
 
@@ -44,18 +66,24 @@ Paste an Instagram reel link — ReelVault understands the reel for you and save
 | Feature | Why it matters |
 |---|---|
 | 🧠 **Automatic analysis** | What the video tells, what it is used for, every point — no manual notes |
-| 🎯 **Exact links only** | Real app/tool/website + exact GitHub repo. Never search pages or generic AI links |
-| 🖼️ **Relevant screenshots** | One clear screenshot by default, more only when the reel needs it |
-| 🗂️ **Auto sections** | Movies · Websites · Apps & Tools · Study · Business · Fitness · Food · Travel · News · Motivation · Shopping |
+| 🎬 **Movies & Music done right** | Official poster + IMDb + where to watch; album cover + where to listen |
+| 🎯 **Exact links only** | Real app/tool/website + exact GitHub repo. Never search pages, homepages or generic AI links |
+| 🛍️ **Shopping links** | Exact product with Buy on Amazon / Flipkart / Myntra / Meesho / AJIO / Nykaa where available |
+| 🖼️ **Right image, every time** | Poster, cover art or relevant subject image — never a blank placeholder or wrong person |
+| 🗂️ **Auto categories** | Movies · Music · Websites · Apps & Tools · Study · Business · Fitness · Food · Travel · News · Motivation · Shopping · Sports · Health · Fashion — plus new categories created automatically when a reel needs one |
+| 📲 **Share-sheet saving** | Instagram Share → ReelVault, saved with a notification |
+| 🔄 **OTA updates** | Small fixes arrive in-app from v1.4.0 — no repeated APK installs |
 | 👤 **Your library is yours** | Separate library for every user, based on the links you save |
 | ☁️ **Cloud sync** | Reinstall or change phone — your library comes back |
 | 🔐 **Email & Google login** | Facebook login and email reminders are **coming soon** for public users |
 
 ## ⬇️ Install in 1 minute
 
-1. Download the APK from the [**v1.0.0 release**](https://github.com/ankitkumartakhar02/reelvault-releases/releases/tag/v1.0.0) (36 MB, Android 7 to latest).
+1. Open the [**Releases page**](https://github.com/ankitkumartakhar02/reelvault-releases/releases) and download the latest APK (Android 7 to latest).
 2. Open it and allow **Install unknown apps** if Android asks.
-3. Log in with **Email or Google**, paste a reel link — done.
+3. Log in with **Email or Google**.
+4. Copy a reel link and open ReelVault — or paste it, or use Instagram **Share → ReelVault**. Done.
+5. On v1.4.0 or newer, future small updates arrive automatically in the app (**Settings → About → Check for updates**).
 
 > Also submitted to the **Orion Store** — review pending.
 
@@ -67,6 +95,7 @@ Paste an Instagram reel link — ReelVault understands the reel for you and save
 | AI analysis | Google Gemini |
 | Auth | Clerk (Email, Google) |
 | Backend | Appwrite Functions + TablesDB |
+| Updates | EAS Update (OTA) |
 | Email | Resend |
 | Legal site | Vercel |
 
