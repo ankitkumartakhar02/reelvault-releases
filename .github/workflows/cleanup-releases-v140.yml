@@ -1,0 +1,68 @@
+name: Keep only ReelVault v1.4.0 release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Delete old releases and tags, keep only v1.4.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Delete every release (including drafts) except v1.4.0
+          gh api "repos/$REPO/releases?per_page=100" --paginate \
+            --jq '.[] | select(.tag_name != "v1.4.0") | .id' |
+          while read -r id; do
+            [ -n "$id" ] || continue
+            echo "Deleting release id $id"
+            gh api -X DELETE "repos/$REPO/releases/$id"
+          done
+          # Delete every tag except v1.4.0
+          gh api "repos/$REPO/tags?per_page=100" --paginate \
+            --jq '.[] | select(.name != "v1.4.0") | .name' |
+          while read -r tag; do
+            [ -n "$tag" ] || continue
+            echo "Deleting tag $tag"
+            gh api -X DELETE "repos/$REPO/git/refs/tags/$tag" || true
+          done
+      - name: Create v1.4.0 release if missing
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v1.4.0 --repo "$REPO" >/dev/null 2>&1; then
+            echo "v1.4.0 release already exists"
+          else
+            gh release create v1.4.0 --repo "$REPO" \
+              --title "ReelVault v1.4.0" \
+              --notes "# ReelVault v1.4.0
+
+          Save Instagram reels and YouTube videos, and find them again when you need them. ReelVault analyses every saved link automatically and organises it by category.
+
+          ## What's new
+          - OTA updates: small fixes arrive inside the app, no new APK needed
+          - Share to ReelVault from Instagram and YouTube
+          - YouTube link support (watch, Shorts, Live, Music)
+          - Actual-video analysis with complete detail and exact links
+          - Multi-item reels: every song, movie or tool shown separately
+          - Categories tab, greeting, cleaner Recent saves and Library
+
+          ## Requirements
+          - Android 7.0 or above
+          - ARM64 device
+
+          ## Installation
+          Uninstall any older version first, then install and sign in. Your library is restored automatically from sync.
+
+          ## Sign-in
+          Email and Google sign-in are available. Facebook sign-in and email reminders are coming soon for public users."
+          fi
+          echo "Remaining releases:"
+          gh release list --repo "$REPO"
